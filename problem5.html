@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>💻 Code Learning Assistant</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #f0f8ff;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #6a5acd, #00bfff);
+      color: white;
+      text-align: center;
+      padding: 30px;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+    header p {
+      margin-top: 10px;
+      font-size: 1.2rem;
+    }
+    nav {
+      background: #ff69b4;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 30px;
+    }
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 20px;
+      box-shadow: 0 6px 12px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .card:hover {
+      transform: scale(1.05);
+    }
+    .card img {
+      width: 80px;
+      margin-bottom: 15px;
+    }
+    .card h2 {
+      color: #6a5acd;
+      margin-bottom: 10px;
+    }
+    .card p {
+      font-size: 0.95rem;
+      margin-bottom: 15px;
+    }
+    .card a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #00bfff;
+      color: white;
+      border-radius: 10px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+    .card a:hover {
+      background: #007acc;
+    }
+    footer {
+      background: #6a5acd;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>💻 Code Learning Assistant</h1>
+    <p>Interactive coding platform with AI-powered guidance</p>
+  </header>
+
+  <!-- Navigation Bar -->
+  <nav>
+    <a href="#features">Features</a>
+    <a href="#resources">Resources</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <!-- Features Section -->
+  <section id="features" class="container">
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/code.png" alt="Code Analysis">
+      <h2>Code Analysis</h2>
+      <p>AI checks your code and provides instant analysis.</p>
+      <a href="#">Try Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/bug.png" alt="Error Detection">
+      <h2>Error Detection</h2>
+      <p>Find and fix bugs quickly with AI-powered debugging.</p>
+      <a href="#">Debug Code</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/exercise.png" alt="Exercises">
+      <h2>Practice Exercises</h2>
+      <p>Generate coding problems and sharpen your skills.</p>
+      <a href="#">Solve Now</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/tutorial.png" alt="Tutorials">
+      <h2>Interactive Tutorials</h2>
+      <p>Step-by-step tutorials to guide your coding journey.</p>
+      <a href="#">Learn More</a>
+    </div>
+  </section>
+
+  <!-- Resources Section -->
+  <section id="resources" class="container">
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/github.png" alt="GitHub">
+      <h2>GitHub Repo</h2>
+      <p>Explore open-source code resources.</p>
+      <a href="https://github.com" target="_blank">Visit GitHub</a>
+    </div>
+
+    <div class="card">
+      <img src="https://img.icons8.com/color/96/youtube-play.png" alt="YouTube">
+      <h2>YouTube Tutorials</h2>
+      <p>Watch coding tutorials from experts.</p>
+      <a href="https://www.youtube.com" target="_blank">Watch Now</a>
+    </div>
+  </section>
+</body>
+</html>
